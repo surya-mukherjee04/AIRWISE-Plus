@@ -1,0 +1,43 @@
+{
+  "comparison": {
+    "RandomForest": {
+      "MAE": 0.2207,
+      "RMSE": 0.3019,
+      "R2": 0.039
+    },
+    "XGBoost": {
+      "MAE": 0.2217,
+      "RMSE": 0.3024,
+      "R2": 0.0361
+    }
+  },
+  "selected_model": "RandomForest",
+  "category_accuracy": 0.5471,
+  "features": [
+    "temperature",
+    "humidity",
+    "PM2_5",
+    "PM10",
+    "NO2",
+    "AQI",
+    "hour",
+    "day",
+    "month"
+  ],
+  "category_bins": [
+    0,
+    0.3,
+    0.7,
+    1.2,
+    5.0
+  ],
+  "category_labels": [
+    "LOW",
+    "MODERATE",
+    "HIGH",
+    "VERY HIGH"
+  ],
+  "note": "Category thresholds are a prototype convention, not a scientific/regulatory standard.",
+  "low_confidence_warning": true,
+  "reliability_note": "R2 below 0.3 indicates the model explains little of the variance in fog_amount using the available features (temperature, humidity, pollutants, time). Predictions should be treated as exploratory/low-confidence, not a reliable fog forecast, until additional predictive features (e.g. actual visibility/wind data) are available."
+}

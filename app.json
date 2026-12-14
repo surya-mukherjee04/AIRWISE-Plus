@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "AIRWISE+",
+    "slug": "airwise-plus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "airwiseplus",
+    "splash": {
+      "backgroundColor": "#0891B2"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.airwiseplus.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "AIRWISE+ uses your location to show current air quality/fog conditions and to calculate routes from where you are."
+      }
+    },
+    "android": {
+      "package": "com.airwiseplus.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "YOUR_GOOGLE_MAPS_API_KEY_HERE"
+        }
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "AIRWISE+ uses your location to show current air quality/fog conditions and to calculate routes from where you are."
+        }
+      ]
+    ]
+  }
+}

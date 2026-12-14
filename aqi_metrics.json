@@ -1,0 +1,25 @@
+{
+  "comparison": {
+    "RandomForest": {
+      "MAE": 0.374,
+      "RMSE": 0.496,
+      "R2": 0.9994
+    },
+    "XGBoost": {
+      "MAE": 0.247,
+      "RMSE": 0.308,
+      "R2": 0.9998
+    }
+  },
+  "selected_model": "XGBoost",
+  "features": [
+    "PM2_5",
+    "PM10",
+    "NO2",
+    "temperature",
+    "humidity",
+    "hour",
+    "day",
+    "month"
+  ]
+}

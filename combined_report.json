@@ -1,0 +1,68 @@
+{
+  "aqi_model": {
+    "comparison": {
+      "RandomForest": {
+        "MAE": 0.157,
+        "RMSE": 0.256,
+        "R2": 0.9998
+      },
+      "XGBoost": {
+        "MAE": 0.247,
+        "RMSE": 0.308,
+        "R2": 0.9998
+      }
+    },
+    "selected_model": "RandomForest",
+    "features": [
+      "PM2_5",
+      "PM10",
+      "NO2",
+      "temperature",
+      "humidity",
+      "hour",
+      "day",
+      "month"
+    ]
+  },
+  "fog_model": {
+    "comparison": {
+      "RandomForest": {
+        "MAE": 0.2209,
+        "RMSE": 0.302,
+        "R2": 0.0384
+      },
+      "XGBoost": {
+        "MAE": 0.2217,
+        "RMSE": 0.3024,
+        "R2": 0.0361
+      }
+    },
+    "selected_model": "RandomForest",
+    "category_accuracy": 0.5177,
+    "features": [
+      "temperature",
+      "humidity",
+      "PM2_5",
+      "PM10",
+      "NO2",
+      "AQI",
+      "hour",
+      "day",
+      "month"
+    ],
+    "category_bins": [
+      0,
+      0.3,
+      0.7,
+      1.2,
+      5.0
+    ],
+    "category_labels": [
+      "LOW",
+      "MODERATE",
+      "HIGH",
+      "VERY HIGH"
+    ],
+    "note": "Category thresholds are a prototype convention, not a scientific/regulatory standard."
+  }
+}
